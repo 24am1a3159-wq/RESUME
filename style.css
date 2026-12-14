@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #edf2f1;
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 25px;
+}
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.10);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 3px solid #16836e;
+    padding-bottom: 25px;
+}
+
+.personal-info {
+    flex: 1;
+}
+
+.personal-info h1 {
+    color: #126b5b;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.personal-info h2 {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.personal-info p {
+    font-size: 14px;
+}
+
+/* Profile Image */
+.profile-photo {
+    width: 130px;
+    height: 155px;
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid #16836e;
+    border-radius: 8px;
+}
+
+/* Sections */
+section {
+    margin-top: 25px;
+}
+
+section h3 {
+    color: #126b5b;
+    font-size: 17px;
+    border-bottom: 1px solid #16836e;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+section p,
+section li {
+    font-size: 14px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+.item {
+    margin-bottom: 12px;
+}
+
+.item h4 {
+    color: #333;
+    font-size: 15px;
+}
+
+/* Footer */
+footer {
+    margin-top: 35px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.signature {
+    font-weight: bold;
+}
+
+/* Print Button */
+.print-btn {
+    display: block;
+    margin: 30px auto 0;
+    padding: 12px 25px;
+    background: #16836e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.print-btn:hover {
+    background: #105d4f;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .resume {
+        padding: 20px;
+    }
+
+    .header {
+        align-items: flex-start;
+    }
+
+    .personal-info h1 {
+        font-size: 19px;
+    }
+
+    .profile-photo {
+        width: 90px;
+        height: 110px;
+    }
+}
+
+/* PDF / Printing */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .resume {
+        box-shadow: none;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .print-btn {
+        display: none;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+}
